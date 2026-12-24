@@ -26,6 +26,6 @@
 - `Giao_dien.mlapp`: File giao diện chính (MATLAB App Designer).
 - **Tìm nghiệm:** `chiadoi.m`, `daycung.m`, `lap.m`, `tieptuyen.m`
 - **Nội suy:** `noisuy_lagrange.m`, `noisuy_newton.m`
-- **Hồi quy:** `HQ_TuyenTinh.m`, `HQ_Logarit.m`
-- **Đạo hàm:** `DaoHam_Oh2.m`
+- **Hồi quy:** `HQ_TuyenTinh.m`, `HQ_HamMu_e.m` , `HQ_HamMu.m`
+- **Đạo hàm:** `DaoHam.m`
 - **Tích phân:** `TP_HinhThang_XY.m`, `TP_HinhThang_Ham.m`, `TP_Simpson13.m`, `TP_Simpson38.m`
