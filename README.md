@@ -12,7 +12,7 @@
 | :--- | :--- | :--- |
 | Lê Võ Thanh Tuyền | 24207048 | Tab Hồi quy & Đạo hàm & Viết báo cáo |
 | Ao Quốc Trung | 24207046 | Tab Tích phân, Thiết kế giao diện & Viết báo cáo |
-| Nguyễn Thành Đạt | 24207052 | Thiết kế giao diện & Hỗ trợ tính năng & Viết báo cáo |
+| Nguyễn Thành Đạt | 24207052 | Thiết kế giao diện & Viết báo cáo |
 | Nguyễn Bảo Quân | 24207081 | Tab Nghiệm & Nội suy & Viết báo cáo |
 
 ## Các chức năng chính
